@@ -2,6 +2,12 @@
 
 Zero dependencies — one HTML file, no images, no libraries, no build step.
 
+## Preview
+
+https://github.com/5UM-4N/rose-led/raw/main/rose-led.mp4
+
+- Interactive page: open `index.html` (or `rose-led.html`) in any modern browser.
+
 ## Tech Stack
 
 | Layer | How it works |
@@ -13,11 +19,6 @@ Zero dependencies — one HTML file, no images, no libraries, no build step.
 | **Glass + rain** | Third canvas. Droplets are real lenses: clip an ellipse, then sample the scene canvas mirrored, zoomed, brightened and darkened. Plus mist, condensation beads, sliding rivulets with wet trails, rain impacts, ripples, sparkle. |
 | **Interaction** | Pointer wipes the glass, click spawns a drop; `prefers-reduced-motion` supported. |
 | **Loop** | `requestAnimationFrame`, clamped delta time, eased bloom timing, slow camera drift and breathing. |
-
-## Preview
-
-- Interactive page: open `index.html` (or `rose-led.html`) in any modern browser.
-- Demo video: [`rose-led.mp4`](./rose-led.mp4)
 
 ## Author & Social
 
